@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>SEWEMA</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background-color: #fcfcfc;
+}
+
+header{
+    background:#333;
+    color:white;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    margin: 0 10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffcc00;
+}
+
+section{
+    padding:20px;
+}
+
+
+#exercice1 {
+    background-color: #eeeeee; /* Contrainte : Fond gris clair */
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;      /* Centre la carte horizontalement */
+}
+
+#exercice1 h2 {
+    text-align: center;        /* Contrainte : Titre centré */
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.carte-profil {
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    padding: 25px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.photo-etudiant {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;       /* Contrainte : Photo ronde */
+    object-fit: cover;
+    border: 3px solid #333;
+    margin-bottom: 20px;
+}
+
+.details-profil {
+    width: 100%;
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.details-profil p {
+    margin: 5px 0;
+}
+
+.details-profil ul {
+    margin-top: 5px;
+    padding-left: 20px;
+}
+
+
+.btn-contact {
+    display: inline-block;
+    background-color: blue;    /* Bouton bleu */
+    color: white;              /* Texte blanc */
+    text-decoration: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    border-radius: 5px;
+    text-align: center;
+    width: 100%;
+    border: none;
+}
+
+.btn-contact:hover {
+    background-color: darkblue;
+}
+
+
+table {
+    width: 100%;
+    max-width: 800px;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #333;
+    color: white;
+}
+
+.galerie{
+    display:flex;
+    gap:10px;
+}
+
+.galerie img{
+    width:200px;
+    height:150px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>SEWEMA</h1>
+
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#exercice1">Exercice 1</a></li>
+            <li><a href="#exercice2">Exercice 2</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section>
+    <h2>Présentation de SEWEMA</h2>
+    <p>SEWEMA est un centre de formation numérique.</p>
+</section>
+
+<section id="exercice2">
+  
+    <h2>MON PROFIL</h2>
+  
+    <div class="carte-profil">
+      
+        <img src="image.jpg" alt="Déo-Gracias" class="photo-etudiant">
+      
+        <div class="details-profil">
+            <p><strong>Nom :</strong> ADIBA Déo-Gracias</p>
+            <p><strong>Filière :</strong> Informatique</p>
+            <p><strong>Niveau :</strong> Licence 1</p>
+          
+            <p style="margin-top: 15px;"><strong>Biographie :</strong></p>
+            <p style="color: #555; font-style: italic;">Je suis passionné par le développement web.</p>
+          
+            <p style="margin-top: 15px;"><strong>Compétences :</strong></p>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Docker</li>
+            </ul>
+        </div>
+      
+        <a href="adibadeograciasguy@gmail.com" class="btn-contact">Me contacter</a>
+      
+    </div>
+
+</section>
+<section id="exercice1">
+    <h2>Questions de Cours</h2>
+
+    <table border="1">
+        <tr>
+            <th>Questions</th>
+            <th>Réponses</th>
+        </tr>
+        <tr>
+            <td>Structure de base HTML5</td>
+            <td>
+                <code>&lt;!DOCTYPE html&gt;<br>
+                &lt;html&gt;<br>
+                &lt;head&gt;&lt;/head&gt;<br>
+                &lt;body&gt;&lt;/body&gt;<br>
+                &lt;/html&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td>Rôle de display:flex</td>
+            <td>Permet d’aligner et organiser les éléments facilement.</td>
+        </tr>
+        <tr>
+            <td>3 balises de formulaire</td>
+            <td><code>&lt;form&gt;</code>, <code>&lt;input&gt;</code>, <code>&lt;button&gt;</code></td>
+        </tr>
+        <tr>
+            <td>Différence entre id et class</td>
+            <td>id est unique, class peut être utilisée plusieurs fois.</td>
+        </tr>
+        <tr>
+            <td>Changer la couleur du texte</td>
+            <td><code>color</code></td>
+        </tr>
+        <tr>
+            <td>Changer la couleur du fond</td>
+            <td><code>background-color</code></td>
+        </tr>
+        <tr>
+            <td>Rôle de href</td>
+            <td>Définit l’adresse d’un lien.</td>
+        </tr>
+        <tr>
+            <td>HTML / CSS</td>
+            <td><strong>HTML :</strong> structure le contenu d’une page.<br><strong>CSS :</strong> gère la mise en forme et le style.</td>
+        </tr>
+    </table>
+</section>
+
+<section>
+    <h2>Galerie</h2>
+    <div class="galerie">
+        <img src="image1.png" alt="Image 1">
+        <img src="image2.png" alt="Image 2">
+        <img src="image3.png" alt="Image 3">
+    </div>
+</section>
+
+<footer>
+    © 2026 SEWEMA - ESCAE-Bénin
+</footer>
+
+</body>
+</html>
